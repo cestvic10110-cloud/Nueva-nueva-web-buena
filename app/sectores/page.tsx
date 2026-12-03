@@ -5,7 +5,7 @@ import { SectoresList }   from '@/components/sectores/SectoresList'
 import { SectorJumpNav }  from '@/components/sectores/SectorJumpNav'
 
 export const metadata: Metadata = {
-  title: 'Cestas por Sector: Lotes, Gourmet y Hostelería',
+  title: 'Cestas para Lotes, Gourmet y Hostelería',
   description: 'Cestas de mimbre al por mayor para lotes de Navidad, retail, gourmet, regalo corporativo, hostelería e interiorismo. Fabricante B2B desde Valencia, 1969.',
   alternates: { canonical: '/sectores' },
 }

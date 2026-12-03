@@ -21,7 +21,7 @@ export async function generateMetadata({
   if (!meta) {
     return {
       title: 'Catálogo de Cestas de Mimbre al por Mayor',
-      description: '+130 modelos de cestas, baúles, bandejas y embalajes artesanales. Fabricante B2B desde Valencia, 1969. Venta solo al por mayor.',
+      description: 'Más de 130 modelos de cestas de mimbre, esparto y palma, baúles, bandejas y embalajes. Fabricantes en Valencia desde 1969. Venta solo al por mayor.',
       alternates: { canonical: '/catalogo' },
     }
   }

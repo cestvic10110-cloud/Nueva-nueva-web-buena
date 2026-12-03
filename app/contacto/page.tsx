@@ -7,7 +7,7 @@ import { COMPANY } from '@/lib/constants'
 
 export const metadata: Metadata = {
   title: 'Pedir Presupuesto al por Mayor',
-  description: 'Solicite presupuesto B2B a Cestería Vicent (Aielo de Malferit, Valencia). Respondemos en menos de 24 horas. Exclusivo para empresas, distribuidores y profesionales.',
+  description: 'Pida presupuesto de cestas de mimbre al por mayor (Aielo de Malferit, Valencia). Respondemos en menos de 24 horas. Solo empresas y profesionales.',
   alternates: { canonical: '/contacto' },
 }
 
