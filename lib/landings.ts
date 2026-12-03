@@ -41,7 +41,7 @@ export const FAMILY_LANDINGS: FamilyLanding[] = [
     heroImage: '/Cestas/7424.png',
     heroAlt: 'Cesta rectangular de mimbre bicolor',
     intro: [
-      'Nuestra gama de cestas combina formas ovaladas y rectangulares con acabados en bicolor, nogal, negro o con cordón plata, y modelos forrados para presentar alimentación o regalo. Además del mimbre, trabajamos fibras como la palma, el esparto y el bambú.',
+      'La venta de cestas al por mayor a empresas es nuestro oficio desde 1969. Nuestra gama combina formas ovaladas y rectangulares con acabados en bicolor, nogal, negro o con cordón plata, y modelos forrados para presentar alimentación o regalo. Además del mimbre, trabajamos fibras como la palma, el esparto y el bambú.',
       'La mayoría de modelos se sirven en dos o tres tallas, desde 40 × 30 cm hasta 60 × 40 cm, con asa fija o abatible. Así puede mantener una misma línea de presentación en distintos tamaños de pedido o de lote.',
     ],
     highlights: [
@@ -53,7 +53,8 @@ export const FAMILY_LANDINGS: FamilyLanding[] = [
     uses: ['Lotes y regalo de empresa', 'Tiendas gourmet', 'Exposición en tienda', 'Hostelería', 'Floristería y decoración'],
     faqs: [
       { q: '¿En qué tallas están disponibles las cestas?', a: 'Depende del modelo. Las series ovaladas y rectangulares se sirven habitualmente en 40 × 30, 50 × 35 y, en algunos modelos, 60 × 40 cm. Cada ficha del catálogo indica sus medidas exactas.' },
-      { q: '¿Las cestas son solo de mimbre?', a: 'No. Además del mimbre tenemos modelos de palma, esparto y bambú, y versiones forradas por dentro.' },
+      { q: '¿Las cestas son solo de mimbre?', a: 'No. Además del mimbre tenemos el capazo de esparto en dos tallas, bolsos de palma en dos tamaños y una cesta de bambú con asa abatible, y versiones forradas por dentro.' },
+      { q: '¿Cómo funciona la venta de cestas al por mayor?', a: 'Elija los modelos en el catálogo de la web o en el catálogo en PDF y pídanos presupuesto indicando referencias y cantidades. El precio depende del volumen; le respondemos en menos de 24 horas laborables y servimos a toda España.' },
       { q: '¿Cuál es el pedido mínimo?', a: 'Vendemos siempre por cantidades y nunca unidades sueltas. El mínimo depende de la referencia: consúltenos y le indicamos las condiciones.' },
       { q: '¿Venden a particulares?', a: 'No. Trabajamos exclusivamente con empresas y no enviamos muestras.' },
     ],

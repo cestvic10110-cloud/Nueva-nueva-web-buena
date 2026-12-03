@@ -83,8 +83,8 @@ const FAQS: Faq[] = [
     a: 'No. Trabajamos exclusivamente con empresas (B2B) y no enviamos muestras.',
   },
   {
-    q: '¿Envían a toda España?',
-    a: 'Sí. Fabricamos en nuestro taller de Valencia y distribuimos a toda España.',
+    q: '¿Sirven cestas de Navidad en Valencia y en el resto de España?',
+    a: "Sí. Nuestro taller y almacén están en Aielo de Malferit (Valencia), en la Vall d'Albaida. Servimos cestas de Navidad al por mayor a empresas de Valencia, Alicante y Castellón, y distribuimos a toda España.",
   },
 ]
 
