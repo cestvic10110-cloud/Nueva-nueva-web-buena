@@ -12,6 +12,9 @@ import { LeadMagnet }        from '@/components/home/LeadMagnet'
 import { ClosingInvitation } from '@/components/home/ClosingInvitation'
 
 export const metadata: Metadata = {
+  title: { absolute: 'Cestas de Mimbre al por Mayor · Fabricantes | Cestería Vicent' },
+  description:
+    'Fabricantes de cestas, cuévanos, bandejas y baúles de mimbre desde 1969. Más de 130 modelos en stock y envío a toda España. Solo empresas. Pida presupuesto.',
   alternates: { canonical: '/' },
 }
 

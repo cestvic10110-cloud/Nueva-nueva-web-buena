@@ -17,9 +17,9 @@ import { FaqAccordion, type Faq } from '@/components/shared/FaqAccordion'
  */
 
 export const metadata: Metadata = {
-  title: 'Cestas Navideñas de Mimbre al por Mayor para Lotes',
+  title: 'Cestas de Navidad al por Mayor para Lotes',
   description:
-    'Cestas navideñas de mimbre vacías para preparar lotes de Navidad. Venta exclusiva a empresas y por cantidades. Fabricantes en Valencia desde 1969. Pida presupuesto.',
+    'Cestas de mimbre vacías para sus lotes de Navidad. Stock para la campaña y envío a toda España. Solo empresas, por cantidades. Fabricantes desde 1969.',
   alternates: { canonical: NAVIDAD_LANDING_PATH },
 }
 
